@@ -1,0 +1,6 @@
+{
+  "name": "Galenson Consulting — Client Scope & Risk Auditor",
+  "description": "Pre-quote scope translator, deterministic CSV hygiene profiler, and two-tier HIPAA/PII scrubber for freelance data analytics engagements.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
