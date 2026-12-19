@@ -2,6 +2,9 @@
 
 A local-first, privacy-hardened pre-quote auditing workbench built for freelance and boutique data analytics practices. It eliminates fixed-price underquoting on dirty data and translates vague client requirements into concrete scope, metric definitions, and Phase 1 / Phase 2 commercial boundaries **before writing a single line of SQL or Python**.
 
+> **Live Demo (No Setup Required):** [**client-scope-risk-auditor.onrender.com**](https://client-scope-risk-auditor.onrender.com/)  
+> Runs in zero-cost Portfolio Demo Mode—click any of the 4 built-in sample scenarios to test live CSV profiling, HIPAA/PII scrubbing, and 3-card scope audits directly in your browser. *(Hosted on Render's free tier; initial load may take 30–50 seconds to wake up if idle.)*
+
 ---
 
 ## Why This Exists
